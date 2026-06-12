@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đảo ngữ trong tiếng Anh - Ôn thi chuyên Anh lớp 9</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --success: #15803d;
+      --danger: #b91c1c;
+      --warning: #b45309;
+      --border: #e5e7eb;
+      --soft-blue: #eff6ff;
+      --soft-green: #ecfdf5;
+      --soft-red: #fef2f2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1d4ed8, #0f172a);
+      color: #fff;
+      padding: 32px 18px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 8px; font-size: 28px; }
+    header p { margin: 0; color: #dbeafe; }
+    main { max-width: 1050px; margin: 0 auto; padding: 24px 16px 56px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    h2 { margin: 0 0 12px; font-size: 22px; color: #111827; }
+    h3 { margin: 18px 0 8px; color: #1f2937; }
+    .note {
+      background: #fffbeb;
+      border-left: 5px solid #f59e0b;
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 12px 0;
+    }
+    .topic {
+      padding: 14px 0;
+      border-top: 1px solid var(--border);
+    }
+    .topic:first-of-type { border-top: 0; }
+    code, .formula {
+      background: #f3f4f6;
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-family: Consolas, Monaco, monospace;
+      color: #111827;
+    }
+    .example {
+      background: var(--soft-blue);
+      border-left: 4px solid var(--primary);
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin: 8px 0;
+    }
+    .quiz-question {
+      border-top: 1px solid var(--border);
+      padding: 16px 0;
+    }
+    .quiz-question:first-child { border-top: 0; }
+    .q-title { font-weight: 700; margin-bottom: 8px; }
+    label {
+      display: block;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin: 7px 0;
+      cursor: pointer;
+      background: #fff;
+    }
+    label:hover { background: #f9fafb; }
+    input[type="radio"] { margin-right: 8px; }
+    button {
+      border: 0;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-weight: 700;
+      cursor: pointer;
+      margin: 8px 8px 8px 0;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-secondary { background: #e5e7eb; color: #111827; }
+    #result {
+      display: none;
+      margin-top: 18px;
+      padding: 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #fff;
+    }
+    .correct { background: var(--soft-green) !important; border-color: #86efac !important; }
+    .wrong { background: var(--soft-red) !important; border-color: #fecaca !important; }
+    .feedback { margin-top: 8px; font-size: 14px; color: var(--muted); }
+    .score-good { color: var(--success); font-weight: 800; }
+    .score-mid { color: var(--warning); font-weight: 800; }
+    .score-low { color: var(--danger); font-weight: 800; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    th, td { border: 1px solid var(--border); padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #f9fafb; }
+    .small { font-size: 14px; color: var(--muted); }
+    footer { text-align: center; color: var(--muted); padding: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ĐẢO NGỮ TRONG TIẾNG ANH</h1>
+    <p>Ôn thi vào lớp 10 chuyên Anh - Trường chuyên Lê Hồng Phong</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Nhận xét tổng quan</h2>
+      <p>Đảo ngữ là phần rất hay xuất hiện trong đề chuyên Anh vì nó kiểm tra cả ngữ pháp, sắc thái nhấn mạnh và khả năng nhận diện cấu trúc. Điểm dễ mất điểm là học sinh chỉ nhớ công thức rời rạc nhưng không nhận ra <strong>tín hiệu đảo ngữ</strong>, ví dụ: <em>Not only, Only when, Hardly, No sooner, So, Such, Were, Had, Should</em>.</p>
+      <div class="note"><strong>Cần nhớ:</strong> Đảo ngữ thường có dạng <span class="formula">Auxiliary verb + Subject + Main verb</span>. Nếu câu không có trợ động từ, thường mượn <strong>do/does/did</strong>.</div>
+    </section>
+
+    <section class="card">
+      <h2>2. Các chủ đề cần học</h2>
+
+      <div class="topic">
+        <h3>Chủ đề 1: Đảo ngữ với trạng từ/phó từ phủ định hoặc bán phủ định</h3>
+        <p><strong>Lý thuyết:</strong> Khi các từ mang nghĩa phủ định hoặc gần phủ định đứng đầu câu, ta đảo trợ động từ lên trước chủ ngữ.</p>
+        <p><strong>Từ thường gặp:</strong> <em>Never, Rarely, Seldom, Little, Hardly ever, Scarcely, Barely, Nowhere, At no time, Under no circumstances, On no account, In no way</em>.</p>
+        <p><strong>Cấu trúc:</strong> <span class="formula">Negative adverbial + auxiliary + S + V</span></p>
+        <div class="example"><strong>Ví dụ:</strong> Never <strong>have I seen</strong> such a beautiful painting.<br/>= I have never seen such a beautiful painting.</div>
+        <div class="example"><strong>Ví dụ:</strong> Under no circumstances <strong>should you open</strong> this door.</div>
+      </div>
+
+      <div class="topic">
+        <h3>Chủ đề 2: Đảo ngữ với Only</h3>
+        <p><strong>Lý thuyết:</strong> Khi cụm bắt đầu bằng <strong>Only</strong> đứng đầu câu để nhấn mạnh điều kiện/thời điểm/cách thức, mệnh đề chính phải đảo ngữ.</p>
+        <p><strong>Cụm thường gặp:</strong> <em>Only then, Only later, Only after, Only when, Only if, Only by, Only in this way</em>.</p>
+        <p><strong>Cấu trúc:</strong> <span class="formula">Only + adverbial/clause + auxiliary + S + V</span></p>
+        <div class="example"><strong>Ví dụ:</strong> Only after the exam <strong>did I realize</strong> how difficult it was.</div>
+        <div class="example"><strong>Ví dụ:</strong> Only by practising every day <strong>can you improve</strong> your writing.</div>
+        <p><strong>Lưu ý:</strong> Nếu <em>Only</em> bổ nghĩa cho chủ ngữ thì không đảo: <em>Only John knew the answer.</em></p>
+      </div>
+
+      <div class="topic">
+        <h3>Chủ đề 3: Đảo ngữ với Not only... but also...</h3>
+        <p><strong>Lý thuyết:</strong> Khi <strong>Not only</strong> đứng đầu câu, vế sau <strong>Not only</strong> phải đảo ngữ; vế <strong>but also</strong> thường giữ trật tự bình thường.</p>
+        <p><strong>Cấu trúc:</strong> <span class="formula">Not only + auxiliary + S + V, but S also + V</span></p>
+        <div class="example"><strong>Ví dụ:</strong> Not only <strong>does she speak</strong> English fluently, but she also writes essays very well.</div>
+      </div>
+
+      <div class="topic">
+        <h3>Chủ đề 4: Đảo ngữ với No sooner... than và Hardly/Scarcely/Barely... when</h3>
+        <p><strong>Lý thuyết:</strong> Dùng để diễn tả một hành động vừa xảy ra thì hành động khác xảy ra ngay sau đó.</p>
+        <p><strong>Cấu trúc:</strong></p>
+        <p><span class="formula">No sooner + had + S + V3/ed + than + S + V2/ed</span></p>
+        <p><span class="formula">Hardly/Scarcely/Barely + had + S + V3/ed + when + S + V2/ed</span></p>
+        <div class="example"><strong>Ví dụ:</strong> No sooner <strong>had I arrived</strong> home than it started to rain.</div>
+        <div class="example"><strong>Ví dụ:</strong> Hardly <strong>had she sat down</strong> when the phone rang.</div>
+      </div>
+
+      <div class="topic">
+        <h3>Chủ đề 5: Đảo ngữ với So... that và Such... that</h3>
+        <p><strong>Lý thuyết:</strong> Khi <strong>So + adjective/adverb</strong> hoặc <strong>Such + noun phrase</strong> đứng đầu câu để nhấn mạnh mức độ, ta đảo ngữ.</p>
+        <p><strong>Cấu trúc:</strong></p>
+        <p><span class="formula">So + adj/adv + auxiliary + S + V + that + clause</span></p>
+        <p><span class="formula">Such + be + noun phrase + that + clause</span></p>
+        <div class="example"><strong>Ví dụ:</strong> So difficult <strong>was the test</strong> that many students could not finish it.</div>
+        <div class="example"><strong>Ví dụ:</strong> Such <strong>was his confidence</strong> that he impressed all the judges.</div>
+      </div>
+
+      <div class="topic">
+        <h3>Chủ đề 6: Đảo ngữ trong câu điều kiện</h3>
+        <p><strong>Lý thuyết:</strong> Có thể bỏ <strong>if</strong> và đảo trợ động từ trong câu điều kiện trang trọng.</p>
+        <p><strong>Loại 1:</strong> <span class="formula">Should + S + V, S + will/can/may + V</span></p>
+        <p><strong>Loại 2:</strong> <span class="formula">Were + S + to V / Were + S + adj/noun, S + would + V</span></p>
+        <p><strong>Loại 3:</strong> <span class="formula">Had + S + V3/ed, S + would have + V3/ed</span></p>
+        <div class="example"><strong>Ví dụ:</strong> Should you need more information, please contact me.</div>
+        <div class="example"><strong>Ví dụ:</strong> Were I you, I would revise the essay.</div>
+        <div class="example"><strong>Ví dụ:</strong> Had he studied harder, he would have passed the exam.</div>
+      </div>
+
+      <div class="topic">
+        <h3>Chủ đề 7: Đảo ngữ sau trạng từ chỉ nơi chốn/phương hướng</h3>
+        <p><strong>Lý thuyết:</strong> Khi trạng từ/cụm trạng từ chỉ nơi chốn hoặc phương hướng đứng đầu câu, có thể đảo toàn bộ động từ chính lên trước chủ ngữ. Dạng này thường dùng với động từ chuyển động hoặc vị trí.</p>
+        <p><strong>Cấu trúc:</strong> <span class="formula">Place/Direction adverbial + V + S</span></p>
+        <div class="example"><strong>Ví dụ:</strong> On the wall <strong>hung</strong> a beautiful painting.</div>
+        <div class="example"><strong>Ví dụ:</strong> Into the room <strong>came</strong> the teacher.</div>
+        <p><strong>Lưu ý:</strong> Nếu chủ ngữ là đại từ, thường không đảo toàn bộ: <em>Here he comes.</em> Không viết <em>Here comes he</em>.</p>
+      </div>
+
+      <div class="topic">
+        <h3>Chủ đề 8: Đảo ngữ với Here/There</h3>
+        <p><strong>Lý thuyết:</strong> <strong>Here/There</strong> đứng đầu câu có thể tạo đảo ngữ khi chủ ngữ là danh từ.</p>
+        <p><strong>Cấu trúc:</strong> <span class="formula">Here/There + V + noun subject</span></p>
+        <div class="example"><strong>Ví dụ:</strong> Here <strong>comes</strong> the bus.</div>
+        <div class="example"><strong>Ví dụ:</strong> There <strong>goes</strong> my last chance.</div>
+        <p><strong>Lưu ý:</strong> Nếu chủ ngữ là đại từ: <em>Here it is.</em> Không viết <em>Here is it.</em></p>
+      </div>
+
+      <div class="topic">
+        <h3>Chủ đề 9: Đảo ngữ với Neither/Nor và So</h3>
+        <p><strong>Lý thuyết:</strong> Dùng để diễn tả sự đồng tình hoặc tương tự.</p>
+        <p><strong>Khẳng định:</strong> <span class="formula">So + auxiliary + S</span></p>
+        <p><strong>Phủ định:</strong> <span class="formula">Neither/Nor + auxiliary + S</span></p>
+        <div class="example"><strong>Ví dụ:</strong> She can speak French, and so <strong>can I</strong>.</div>
+        <div class="example"><strong>Ví dụ:</strong> He does not like horror films, and neither <strong>do I</strong>.</div>
+      </div>
+
+      <div class="topic">
+        <h3>Chủ đề 10: Đảo ngữ với as/though trong mệnh đề nhượng bộ</h3>
+        <p><strong>Lý thuyết:</strong> Đưa tính từ, trạng từ, danh từ hoặc động từ lên trước <strong>as/though</strong> để nhấn mạnh sự nhượng bộ.</p>
+        <p><strong>Cấu trúc:</strong> <span class="formula">Adj/Adv/Noun/V + as/though + S + V, clause</span></p>
+        <div class="example"><strong>Ví dụ:</strong> Tired as he was, he continued studying.</div>
+        <div class="example"><strong>Ví dụ:</strong> Try as she might, she could not solve the problem.</div>
+        <p><strong>Lưu ý:</strong> Với danh từ số ít, thường bỏ mạo từ: <em>Child as he is, he understands the issue.</em></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Bài quiz áp dụng - 20 câu trắc nghiệm</h2>
+      <p class="small">Chọn đáp án đúng nhất. Sau khi bấm “Nộp bài”, hệ thống sẽ chấm điểm và hiện đáp án đúng kèm giải thích ngắn.</p>
+      <form id="quizForm"></form>
+      <button class="btn-primary" type="button" onclick="submitQuiz()">Nộp bài</button>
+      <button class="btn-secondary" type="button" onclick="resetQuiz()">Làm lại</button>
+      <div id="result"></div>
+    </section>
+  </main>
+
+  <footer>Designed for Grade 9 students preparing for specialized English entrance exams.</footer>
+
+  <script>
+    const questions = [
+      {
+        q: "Never ______ such a difficult question before.",
+        options: ["I have seen", "have I seen", "I saw", "did I seen"],
+        answer: 1,
+        explain: "Never đứng đầu câu nên đảo trợ động từ: Never have I seen..."
+      },
+      {
+        q: "Only after he had finished his homework ______ allowed to watch TV.",
+        options: ["he was", "was he", "he did", "did he was"],
+        answer: 1,
+        explain: "Only after + clause đứng đầu câu, mệnh đề chính đảo: was he allowed..."
+      },
+      {
+        q: "Not only ______ English well, but she also speaks French fluently.",
+        options: ["she speaks", "does she speak", "speaks she", "she does speak"],
+        answer: 1,
+        explain: "Not only đứng đầu câu cần đảo trợ động từ: does she speak."
+      },
+      {
+        q: "No sooner ______ the station than the train left.",
+        options: ["we reached", "had we reached", "did we reached", "we had reached"],
+        answer: 1,
+        explain: "Cấu trúc: No sooner had S + V3/ed than..."
+      },
+      {
+        q: "Hardly ______ down when the teacher entered the classroom.",
+        options: ["the students sat", "had the students sat", "did the students sat", "the students had sat"],
+        answer: 1,
+        explain: "Cấu trúc: Hardly had S + V3/ed when..."
+      },
+      {
+        q: "So beautiful ______ that everyone stopped to admire it.",
+        options: ["was the painting", "the painting was", "did the painting be", "be the painting"],
+        answer: 0,
+        explain: "So + adjective đứng đầu câu: So beautiful was the painting that..."
+      },
+      {
+        q: "Such ______ that nobody dared to question him.",
+        options: ["his confidence was", "was his confidence", "did his confidence", "his confidence did"],
+        answer: 1,
+        explain: "Cấu trúc nhấn mạnh: Such was his confidence that..."
+      },
+      {
+        q: "______ you need any help, please call me.",
+        options: ["Had", "Were", "Should", "Did"],
+        answer: 2,
+        explain: "Điều kiện loại 1 trang trọng: Should you need... = If you need..."
+      },
+      {
+        q: "______ I you, I would accept the offer.",
+        options: ["Should", "Had", "Were", "Did"],
+        answer: 2,
+        explain: "Câu điều kiện loại 2 đảo ngữ: Were I you..."
+      },
+      {
+        q: "______ he listened to my advice, he would not have failed.",
+        options: ["Had", "Should", "Were", "Did"],
+        answer: 0,
+        explain: "Câu điều kiện loại 3 đảo ngữ: Had he listened..."
+      },
+      {
+        q: "On the table ______ several old books.",
+        options: ["were", "was", "did", "stood"],
+        answer: 0,
+        explain: "Cụm nơi chốn đứng đầu câu, đảo động từ be: On the table were several old books."
+      },
+      {
+        q: "Into the classroom ______ the headmaster.",
+        options: ["walked", "did walk", "walking", "was walked"],
+        answer: 0,
+        explain: "Trạng từ phương hướng đứng đầu: Into the classroom walked the headmaster."
+      },
+      {
+        q: "Here ______ the documents you asked for.",
+        options: ["is", "are", "comes", "has"],
+        answer: 1,
+        explain: "Chủ ngữ số nhiều là documents nên dùng are: Here are the documents..."
+      },
+      {
+        q: "She has never been to Japan, and neither ______.",
+        options: ["I have", "have I", "I do", "do I"],
+        answer: 1,
+        explain: "Đồng tình phủ định với hiện tại hoàn thành: neither have I."
+      },
+      {
+        q: "Tom can solve the problem quickly, and so ______ Mary.",
+        options: ["can", "does", "is", "has"],
+        answer: 0,
+        explain: "Đồng tình khẳng định với can: so can Mary."
+      },
+      {
+        q: "Rarely ______ such an honest answer from a politician.",
+        options: ["we hear", "do we hear", "we heard", "did we heard"],
+        answer: 1,
+        explain: "Rarely đứng đầu câu cần đảo: do we hear."
+      },
+      {
+        q: "Under no circumstances ______ your password with anyone.",
+        options: ["you should share", "should you share", "you share", "do you should share"],
+        answer: 1,
+        explain: "Under no circumstances đứng đầu câu: should you share."
+      },
+      {
+        q: "Only by reading widely ______ improve your vocabulary.",
+        options: ["you can", "can you", "you do", "do you can"],
+        answer: 1,
+        explain: "Only by + V-ing đứng đầu, mệnh đề chính đảo: can you improve..."
+      },
+      {
+        q: "Tired as he ______, he kept working until midnight.",
+        options: ["was", "were", "is", "be"],
+        answer: 0,
+        explain: "Mệnh đề nhượng bộ đảo: Tired as he was,..."
+      },
+      {
+        q: "Little ______ how serious the problem was.",
+        options: ["she knew", "did she know", "she did know", "knew she"],
+        answer: 1,
+        explain: "Little mang nghĩa phủ định đứng đầu câu nên đảo: Little did she know..."
+      }
+    ];
+
+    const form = document.getElementById('quizForm');
+
+    function renderQuiz() {
+      form.innerHTML = '';
+      questions.forEach((item, index) => {
+        const div = document.createElement('div');
+        div.className = 'quiz-question';
+        div.id = `question-${index}`;
+        let html = `<div class="q-title">Câu ${index + 1}. ${item.q}</div>`;
+        item.options.forEach((opt, i) => {
+          html += `<label id="label-${index}-${i}"><input type="radio" name="q${index}" value="${i}"> ${String.fromCharCode(65 + i)}. ${opt}</label>`;
+        });
+        html += `<div class="feedback" id="feedback-${index}"></div>`;
+        div.innerHTML = html;
+        form.appendChild(div);
+      });
+    }
+
+    function submitQuiz() {
+      let score = 0;
+      let unanswered = [];
+      questions.forEach((item, index) => {
+        const selected = document.querySelector(`input[name="q${index}"]:checked`);
+        for (let i = 0; i < item.options.length; i++) {
+          const label = document.getElementById(`label-${index}-${i}`);
+          label.classList.remove('correct', 'wrong');
+        }
+        const feedback = document.getElementById(`feedback-${index}`);
+        if (!selected) {
+          unanswered.push(index + 1);
+          feedback.innerHTML = `<span style="color:#b45309;"><strong>Chưa trả lời.</strong></span> Đáp án đúng: ${String.fromCharCode(65 + item.answer)}. ${item.options[item.answer]}. ${item.explain}`;
+          document.getElementById(`label-${index}-${item.answer}`).classList.add('correct');
+          return;
+        }
+        const chosen = Number(selected.value);
+        if (chosen === item.answer) {
+          score++;
+          document.getElementById(`label-${index}-${chosen}`).classList.add('correct');
+          feedback.innerHTML = `<span style="color:#15803d;"><strong>Đúng.</strong></span> ${item.explain}`;
+        } else {
+          document.getElementById(`label-${index}-${chosen}`).classList.add('wrong');
+          document.getElementById(`label-${index}-${item.answer}`).classList.add('correct');
+          feedback.innerHTML = `<span style="color:#b91c1c;"><strong>Sai.</strong></span> Đáp án đúng: ${String.fromCharCode(65 + item.answer)}. ${item.options[item.answer]}. ${item.explain}`;
+        }
+      });
+
+      const percent = Math.round(score / questions.length * 100);
+      let levelClass = 'score-low';
+      let comment = 'Cần học lại lý thuyết cơ bản, đặc biệt là dấu hiệu nhận biết đảo ngữ.';
+      if (percent >= 80) {
+        levelClass = 'score-good';
+        comment = 'Tốt. Bạn đã nắm khá chắc các dạng đảo ngữ chính. Nên luyện thêm bài viết lại câu nâng cao.';
+      } else if (percent >= 60) {
+        levelClass = 'score-mid';
+        comment = 'Tạm ổn nhưng chưa đủ chắc cho đề chuyên. Cần rà lại các dạng Only, No sooner/Hardly và đảo ngữ điều kiện.';
+      }
+
+      const result = document.getElementById('result');
+      result.style.display = 'block';
+      result.innerHTML = `
+        <h3>Kết quả</h3>
+        <p class="${levelClass}">Bạn đúng ${score}/${questions.length} câu (${percent}%).</p>
+        <p>${comment}</p>
+        ${unanswered.length ? `<p><strong>Các câu chưa trả lời:</strong> ${unanswered.join(', ')}.</p>` : ''}
+        <p class="small">Đáp án và giải thích đã được hiển thị ngay dưới từng câu.</p>
+      `;
+      result.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function resetQuiz() {
+      document.querySelectorAll('input[type="radio"]').forEach(input => input.checked = false);
+      document.querySelectorAll('label').forEach(label => label.classList.remove('correct', 'wrong'));
+      document.querySelectorAll('.feedback').forEach(fb => fb.innerHTML = '');
+      const result = document.getElementById('result');
+      result.style.display = 'none';
+      result.innerHTML = '';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    renderQuiz();
+  </script>
+</body>
+</html>
